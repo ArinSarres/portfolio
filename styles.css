@@ -982,3 +982,94 @@ a:hover .arrow-link span, .arrow-link:hover span { transform: translateX(4px); }
 @media (prefers-reduced-motion: reduce) {
   .pb-values-track { animation: none; }
 }
+
+/* ---------- Thousandfold ---------- */
+.tfold-needs, .tfold-system, .tfold-rules, .tfold-compare, .tfold-row { --tfold-blue: #2c5fcc; width: 100%; }
+
+/* Who it's for: need and answer, side by side */
+.tfold-needs { border-collapse: collapse; text-align: left; }
+.tfold-needs th, .tfold-needs td { padding: var(--s-4) var(--s-5) var(--s-4) 0; border-bottom: 1px solid var(--line); vertical-align: top; line-height: calc(1em + 2pt); }
+.tfold-needs thead th { font-size: var(--fs-xs); font-weight: 500; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--muted); }
+.tfold-needs tbody th { width: 24%; font-weight: 500; color: var(--ink); }
+.tfold-needs td:nth-child(2) { width: 32%; }
+
+/* Phone screens in a row */
+.tfold-row { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: space-between; gap: var(--s-6); }
+.tfold-row figure { margin: 0; }
+.tfold-row img { display: block; width: 100%; height: auto; border-radius: 32px; }
+.tfold-row figcaption { margin-top: var(--s-4); font-size: var(--fs-base); line-height: calc(1em + 2pt); }
+.tfold-row b { font-weight: 500; color: var(--ink); }
+
+/* Library to screens */
+.tfold-system { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: var(--s-5); }
+.tfold-node { padding: var(--s-6) var(--s-5); border: 1px solid var(--line); border-radius: var(--radius); }
+.tfold-node strong { display: block; margin-bottom: var(--s-1); font-size: var(--fs-lg); font-weight: 500; color: var(--ink); }
+.tfold-node span { display: block; line-height: calc(1em + 2pt); font-size: var(--fs-sm); color: var(--muted); }
+.tfold-node--hub { background: #171717; border-color: #171717; }
+.tfold-node--hub strong { color: #fff; }
+.tfold-node--hub span { color: #c9c9c9; }
+.tfold-link { font-size: var(--fs-xl); color: var(--tfold-blue); }
+.tfold-outputs { list-style: none; margin: 0; padding: 0; }
+.tfold-outputs li { display: flex; justify-content: space-between; gap: var(--s-4); padding: var(--s-3) 0; border-bottom: 1px solid var(--line); font-size: var(--fs-sm); color: var(--muted); }
+.tfold-outputs li:last-child { border-bottom: 0; }
+.tfold-outputs strong { font-weight: 500; color: var(--ink); }
+
+/* Three short notes */
+.tfold-rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-6); }
+.tfold-rules h3 { margin-bottom: var(--s-2); font-size: var(--fs-lg); font-weight: 500; line-height: var(--lh-snug); }
+.tfold-rules code { font-size: .9em; color: var(--tfold-blue); overflow-wrap: anywhere; }
+
+/* Phone beside large kiosk */
+.tfold-compare { display: grid; grid-template-columns: minmax(0, 280fr) minmax(0, 360fr) minmax(0, 440fr); align-items: center; gap: var(--s-7); }
+.tfold-compare > img { display: block; width: 100%; height: auto; border-radius: 32px; }
+.tfold-compare > img:last-child { border-radius: 14px; }
+.tfold-compare-text { display: flex; flex-direction: column; gap: var(--s-5); }
+.tfold-compare-text .eyebrow { margin-bottom: var(--s-1); }
+.tfold-compare-text p { font-size: var(--fs-lg); line-height: calc(1em + 2pt); color: var(--ink); }
+
+/* Where Claude fit in: four points in the process */
+.tfold-ai { list-style: none; width: 100%; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-6); }
+.tfold-ai li { position: relative; padding-top: var(--s-5); }
+.tfold-ai li::before { content: ""; position: absolute; top: 0; left: 0; right: calc(-1 * var(--s-6)); border-top: 2px dashed var(--coral); }
+.tfold-ai li:last-child::before { right: 0; }
+.tfold-ai li::after { content: ""; position: absolute; top: -4px; left: 0; width: 10px; height: 10px; box-sizing: border-box; border: 2px solid var(--coral); border-radius: 50%; background: var(--bg); }
+.tfold-ai .eyebrow { margin-bottom: var(--s-2); }
+.tfold-ai h3 { margin-bottom: var(--s-2); font-size: var(--fs-lg); font-weight: 500; line-height: var(--lh-snug); }
+.tfold-map { overflow: visible; }
+.tfold-map img { border: 1px solid var(--line); border-radius: var(--radius); }
+.tfold-map figcaption { margin-top: var(--s-3); font-size: var(--fs-sm); color: var(--muted); line-height: calc(1em + 2pt); }
+
+/* Audit: what was found, what changed */
+.tfold-facts { max-width: none; }
+.tfold-audit tbody th { width: 18%; }
+.tfold-audit td:nth-child(2) { width: 42%; }
+.tfold-sample { display: inline-block; margin-right: var(--s-2); padding: var(--s-2) var(--s-5); border-radius: 9px; background: var(--tfold-blue); color: #fff; font-size: var(--fs-sm); }
+.tfold-sample--before { color: #000; }
+
+@media (max-width: 720px) {
+  .tfold-needs thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .tfold-needs, .tfold-needs tbody, .tfold-needs tr, .tfold-needs th, .tfold-needs td { display: block; width: auto !important; }
+  .tfold-needs tr { padding: var(--s-4) 0; border-bottom: 1px solid var(--line); }
+  .tfold-needs tbody th, .tfold-needs td { padding: 0; border: 0; }
+  .tfold-needs td { margin-top: var(--s-2); }
+  .tfold-needs td::before { content: attr(data-label); display: block; font-size: var(--fs-xs); color: var(--muted); }
+  .tfold-row { grid-template-columns: minmax(0, 280px); justify-content: center; }
+  .tfold-row--river { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-2); }
+  .tfold-row--river img { border-radius: 14px; }
+  .tfold-system, .tfold-rules { grid-template-columns: 1fr; }
+  .tfold-ai { grid-template-columns: 1fr; gap: 0; }
+  .tfold-ai li { padding: 0 0 var(--s-6) var(--s-6); }
+  .tfold-ai li:last-child { padding-bottom: 0; }
+  .tfold-ai li::before, .tfold-ai li:last-child::before { top: 4px; bottom: -4px; left: 4px; right: auto; border-top: 0; border-left: 2px dashed var(--coral); }
+  .tfold-ai li:last-child::before { display: none; }
+  .tfold-ai li::after { top: 4px; }
+  .tfold-link { justify-self: center; transform: rotate(90deg); }
+  .tfold-compare { grid-template-columns: 280fr 440fr; gap: var(--s-5) var(--s-4); }
+  .tfold-compare > img { border-radius: 16px; }
+  .tfold-compare-text { grid-column: 1 / -1; order: 1; }
+  .tfold-flow .flow-stage { grid-template-columns: 1fr; }
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  .tfold-ai { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s-7); }
+  .tfold-ai li:nth-child(2)::before { right: 0; }
+}

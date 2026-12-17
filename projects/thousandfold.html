@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Arin Sarres - Thousandfold</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="no-panels">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container container-wide header-inner">
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html" class="active" aria-current="page">My Work</a></li>
+          <li><a href="../resume.html">Résumé</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="logo" href="../index.html"><img src="../images/site/logo.png" alt="Arin Sarres, my work" width="83" height="52"></a>
+      <div class="header-right">
+        <a class="social" href="https://www.linkedin.com/in/arin-sarres-" target="_blank" rel="noopener" aria-label="LinkedIn (opens in new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg></a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container">
+      <header class="case-header" id="top">
+        <a class="arrow-link back" href="../index.html"><span aria-hidden="true">&larr;</span> All work</a>
+        <span class="eyebrow">Case study 07</span>
+        <h1>Thousandfold</h1>
+        <p class="lead">With a partner, I designed and coded one design system for a citywide art festival, then carried it across a phone app, a website and two street kiosks.</p>
+      </header>
+    </div>
+    <div class="container container-wide case-body">
+        <figure class="figure"><img src="../images/thousandfold/thousandfold-hero.jpg" alt="Thousandfold on four screens: the phone app, the website with the line Follow the river, find the art, the small voting kiosk and the large street kiosk" width="2400" height="1223"></figure>
+        <dl class="pb-facts">
+          <div><dt>Team</dt><dd>Arin Sarres and Anna Roe</dd></div>
+          <div><dt>Timeline</dt><dd>November 17 to December 15, 2026</dd></div>
+          <div><dt>Tools</dt><dd>Figma, HTML, CSS, JavaScript and Claude</dd></div>
+        </dl>
+
+        <div class="case-section"><h2>The challenge</h2></div>
+        <p class="case-text">Thousandfold is a fictional three-week art festival spread across downtown Grand Rapids. Visitors explore venues, learn about artists and vote for their favorite pieces. At that size, it&#x27;s easy to spend the day working out where to go instead of looking at art.</p>
+        <p class="case-text">Our brief was to make the festival easy to explore on every screen a visitor might touch, without asking them to relearn how it works each time.</p>
+
+        <div class="case-section"><h2>Five kinds of people, one festival</h2></div>
+        <table class="tfold-needs">
+          <thead><tr><th scope="col">Who</th><th scope="col">Needs</th><th scope="col">What we made</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">First-time visitor</th><td data-label="Needs">A way in that doesn&#x27;t need a plan</td><td data-label="What we made">Explore opens on four clear choices: art, artists, events and venues</td></tr>
+            <tr><th scope="row">Returning visitor and voter</th><td data-label="Needs">To find a piece again and vote for it fast</td><td data-label="What we made">Saved works show up on the map and at the voting kiosk</td></tr>
+            <tr><th scope="row">Artist</th><td data-label="Needs">Clear updates and easy access to their entry</td><td data-label="What we made">An artist home for registering a piece, tracking votes and reading messages</td></tr>
+            <tr><th scope="row">Volunteer and venue host</th><td data-label="Needs">A straightforward sign-up</td><td data-label="What we made">A step-by-step volunteer sign-up on the website</td></tr>
+            <tr><th scope="row">Family with children</th><td data-label="Needs">Restrooms, food and places to rest</td><td data-label="What we made">Map filters for restrooms, food, family and seating</td></tr>
+          </tbody>
+        </table>
+
+        <div class="case-section"><h2>The idea: a river of a thousand works</h2></div>
+        <p class="case-text">The Grand River runs through the city, so we made it the line that runs through the festival. The interface stays nearly black and white, and the art brings the color. On Explore, the river repaints itself with a different artwork every few seconds.</p>
+        <div class="tfold-row tfold-row--river">
+          <figure>
+            <img src="../images/thousandfold/river-field-notes.jpg" alt="Explore screen with the river painted in the reds, blues and oranges of Field Notes" width="786" height="1704" loading="lazy">
+          </figure>
+          <figure>
+            <img src="../images/thousandfold/river-heat-map.jpg" alt="The same Explore screen with the river painted deep red" width="786" height="1704" loading="lazy">
+          </figure>
+          <figure>
+            <img src="../images/thousandfold/river-after-the-flood.jpg" alt="The same Explore screen with the river painted in the soft greens and purples of After the Flood" width="786" height="1704" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="case-section"><h2>Build the parts before the screens</h2></div>
+        <p class="case-text">We drew the component library in Figma, then coded it in HTML and CSS. Every phone, website and kiosk screen is built from that same set, so fixing a button once fixes it everywhere.</p>
+        <div class="tfold-system" role="img" aria-label="The Figma library becomes a coded library of 78 components, which feeds the phone app, the website, the small kiosk and the large kiosk">
+          <div class="tfold-node"><strong>Figma library</strong><span>Components, color styles and spacing variables</span></div>
+          <div class="tfold-link" aria-hidden="true">&rarr;</div>
+          <div class="tfold-node tfold-node--hub"><strong>Coded library</strong><span>78 components with the same names as Figma</span></div>
+          <div class="tfold-link" aria-hidden="true">&rarr;</div>
+          <ul class="tfold-outputs"><li><strong>Phone</strong> 393 &times; 852</li><li><strong>Website</strong> 1728 wide</li><li><strong>Small kiosk</strong> 830 &times; 400</li><li><strong>Large kiosk</strong> 1080 &times; 1920</li></ul>
+        </div>
+        <figure class="figure"><img src="../images/thousandfold/thousandfold-components.jpg" alt="Part of the Thousandfold component library: tab bar, buttons, search bar, map filter panel, weather alert, amenity toggles, venue card and directions card, each labeled with its Figma name" width="2400" height="1500" loading="lazy"></figure>
+        <div class="tfold-rules">
+          <div><h3>Same name in Figma and code</h3><p><code>Navigation/TabBar</code> in Figma is <code>tf-tab-bar</code> in code. The brief asked us to bring AI into our process, so names had to make sense to designers, developers and AI.</p></div>
+          <div><h3>Four templates, every detail page</h3><p>Artwork, artist, venue and event pages on the phone each come from one template. Change the template and every page of that kind follows.</p></div>
+          <div><h3>One source for content</h3><p>The phone app and the voting kiosk read titles, artists and hours from the same file, so they can&#x27;t disagree about a piece.</p></div>
+        </div>
+
+        <div class="case-section"><h2>Where Claude fit in</h2></div>
+        <p class="case-text">I worked with Claude, an AI assistant, from research through testing. I set the direction and made the design decisions. Claude helped me research, build and check the work.</p>
+        <ol class="tfold-ai">
+          <li><span class="eyebrow">Research</span><h3>Map a real festival first</h3><p>Together we mapped a visitor&#x27;s journey through ArtPrize 2026 in nine phases. One idea from that map, &ldquo;let people favorite now, vote later,&rdquo; is how voting starts at our kiosk.</p></li>
+          <li><span class="eyebrow">Prototype in Figma</span><h3>Work out the flows</h3><p>I used Claude while prototyping the phone and kiosk flows in Figma. The phone alone grew to 12 flows, and those frames became the reference for the code.</p></li>
+          <li><span class="eyebrow">Prototype in code</span><h3>Make it real enough to use</h3><p>With Claude I turned the Figma frames into working HTML, CSS and JavaScript. We also built one directory of 20 artworks and 15 venues that fills the map and the detail pages.</p></li>
+          <li><span class="eyebrow">Audit</span><h3>Test it before calling it done</h3><p>Claude audited the voting kiosk on all 10 screens, in English and Spanish. It found 15 issues, and we fixed all of them the same day.</p></li>
+        </ol>
+        <figure class="figure tfold-map">
+          <a href="../images/thousandfold/experience-map.jpg" target="_blank" rel="noopener"><img src="../images/thousandfold/experience-map.jpg" alt="Experience map of a first-time visitor at ArtPrize 2026, with nine phases from Discover to Reflect and return, and rows for actions, touchpoints, feelings, pain points and design opportunities (opens full size in a new tab)" width="2400" height="1703" loading="lazy"></a>
+          <figcaption>The ArtPrize 2026 experience map. The bottom row lists the design ideas that came out of it.</figcaption>
+        </figure>
+
+        <div class="case-section"><h2>From your pocket to the street</h2></div>
+        <p class="case-text">I built the large kiosk by scaling the phone layout up to fill a 55-inch screen. Then I changed what a phone takes for granted.</p>
+        <div class="tfold-compare">
+          <img src="../images/thousandfold/river-field-notes.jpg" alt="Explore on the phone, with the tab bar along the bottom" width="786" height="1704" loading="lazy">
+          <div class="tfold-compare-text">
+            <div><span class="eyebrow">Navigation</span><p>The tab bar turns on its side and becomes a rail on the right edge.</p></div>
+            <div><span class="eyebrow">Typing</span><p>A street kiosk has no keyboard, so search brings up its own.</p></div>
+            <div><span class="eyebrow">The next person</span><p>After 90 seconds without a touch, it goes back to Explore.</p></div>
+            <div><span class="eyebrow">Language</span><p>Spanish moves out of settings and onto the screen, one tap away.</p></div>
+          </div>
+          <img src="../images/thousandfold/kiosk-large-explore.jpg" alt="Explore on the large kiosk, with the tab bar as a vertical rail on the right and a Spanish button below it" width="1080" height="1920" loading="lazy">
+        </div>
+
+        <div class="case-section"><h2>Vote at the kiosk in six steps</h2></div>
+        <figure class="flow flow--large tfold-flow" aria-label="Voting at the small kiosk, in six steps">
+          <div class="flow-stage" style="aspect-ratio:1000/486">
+            <svg class="flow-lines" viewBox="0 0 1000 486" aria-hidden="true" focusable="false">
+              <path d="M290 70 C330 70, 315 106, 355 106" />
+              <path d="M645 106 C685 106, 670 70, 710 70" />
+              <path d="M930 140 C930 225, 910 238, 830 238 L245 238 C165 238, 145 242, 145 270" />
+              <path d="M290 340 C330 340, 315 376, 355 376" />
+              <path d="M645 376 C685 376, 670 340, 710 340" />
+              <g class="flow-dots">
+                <circle cx="290" cy="70" r="4" /><circle cx="355" cy="106" r="4" /><circle cx="645" cy="106" r="4" /><circle cx="710" cy="70" r="4" />
+                <circle cx="930" cy="140" r="4" /><circle cx="145" cy="270" r="4" />
+                <circle cx="290" cy="340" r="4" /><circle cx="355" cy="376" r="4" /><circle cx="645" cy="376" r="4" /><circle cx="710" cy="340" r="4" />
+              </g>
+            </svg>
+          <a class="flow-screen" href="../images/thousandfold/kiosk-vote-01-scan.jpg" target="_blank" rel="noopener"
+            style="left:0.000%;top:0.000%;width:29.000%">
+            <img src="../images/thousandfold/kiosk-vote-01-scan.jpg" alt="Scan to vote start screen with a target to hold the app&#x27;s code against (opens full size in a new tab)" width="1660" height="800" loading="lazy">
+            <span class="flow-label"><b>01</b> Scan your app&#x27;s code</span>
+          </a>
+          <a class="flow-screen" href="../images/thousandfold/kiosk-vote-02-favorites.jpg" target="_blank" rel="noopener"
+            style="left:35.500%;top:7.407%;width:29.000%">
+            <img src="../images/thousandfold/kiosk-vote-02-favorites.jpg" alt="Select from your favorites screen showing saved artworks and a search bar (opens full size in a new tab)" width="1660" height="800" loading="lazy">
+            <span class="flow-label"><b>02</b> Pick from your favorites</span>
+          </a>
+          <a class="flow-screen" href="../images/thousandfold/kiosk-vote-03-piece.jpg" target="_blank" rel="noopener"
+            style="left:71.000%;top:0.000%;width:29.000%">
+            <img src="../images/thousandfold/kiosk-vote-03-piece.jpg" alt="After the Flood by Sarah Lindqvist, with the artist&#x27;s portrait and a Vote button (opens full size in a new tab)" width="1660" height="800" loading="lazy">
+            <span class="flow-label"><b>03</b> Check the piece</span>
+          </a>
+          <a class="flow-screen" href="../images/thousandfold/kiosk-vote-04-confirm.jpg" target="_blank" rel="noopener"
+            style="left:0.000%;top:55.556%;width:29.000%">
+            <img src="../images/thousandfold/kiosk-vote-04-confirm.jpg" alt="Confirm vote screen explaining that the vote is final and each category gets one vote (opens full size in a new tab)" width="1660" height="800" loading="lazy">
+            <span class="flow-label"><b>04</b> Confirm</span>
+          </a>
+          <a class="flow-screen" href="../images/thousandfold/kiosk-vote-05-confirmed.jpg" target="_blank" rel="noopener"
+            style="left:35.500%;top:62.963%;width:29.000%">
+            <img src="../images/thousandfold/kiosk-vote-05-confirmed.jpg" alt="Vote confirmed screen with Done, Keep voting and View leaderboard buttons (opens full size in a new tab)" width="1660" height="800" loading="lazy">
+            <span class="flow-label"><b>05</b> Keep going or finish</span>
+          </a>
+          <a class="flow-screen" href="../images/thousandfold/kiosk-vote-06-leaderboard.jpg" target="_blank" rel="noopener"
+            style="left:71.000%;top:55.556%;width:29.000%">
+            <img src="../images/thousandfold/kiosk-vote-06-leaderboard.jpg" alt="Leaderboard screen with the first place artwork in the 2D category (opens full size in a new tab)" width="1660" height="800" loading="lazy">
+            <span class="flow-label"><b>06</b> See the standings</span>
+          </a>
+          </div>
+        </figure>
+
+        <div class="case-section"><h2>The audit that fixed the vote</h2></div>
+        <p class="case-text">The most serious issue would never show up in a mockup. Claude ran the voting flow twice in a row and found that a second vote quietly replaced the first. The rule itself was undefined, so that was my decision to make: one vote per category.</p>
+        <dl class="pb-facts tfold-facts">
+          <div><dt>Checked</dt><dd>10 screens in 2 languages, at the kiosk&#x27;s real size</dd></div>
+          <div><dt>Found</dt><dd>15 issues: 1 critical, 4 major, 5 accessibility and 5 smaller notes</dd></div>
+          <div><dt>Checked again</dt><dd>No contrast failures and no overlapping text in either language</dd></div>
+        </dl>
+        <table class="tfold-needs tfold-audit">
+          <thead><tr><th scope="col">Issue</th><th scope="col">Claude found</th><th scope="col">What changed</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Voting twice</th><td data-label="Claude found">A vote the screen called &ldquo;locked&rdquo; could be replaced by a second vote, with no warning</td><td data-label="What changed">One vote per category, final once confirmed</td></tr>
+            <tr><th scope="row">Walking away</th><td data-label="Claude found">After voting there was no way to sign out, so an account could stay open for up to 70 seconds</td><td data-label="What changed">Done signs you out, and the screen signs out by itself after 30 seconds</td></tr>
+            <tr><th scope="row">Confirm note</th><td data-label="Claude found">&ldquo;After clicking yes this vote will be locked and can not be changed&rdquo;</td><td data-label="What changed">&ldquo;Once you tap Confirm, your 2D vote is final. You get one vote in each category.&rdquo;</td></tr>
+            <tr><th scope="row">Main button</th><td data-label="Claude found"><span class="tfold-sample tfold-sample--before">Vote</span> 3.62:1 contrast, below the 4.5:1 standard</td><td data-label="What changed"><span class="tfold-sample">Vote</span> 5.81:1 contrast, passes</td></tr>
+            <tr><th scope="row">Small labels</th><td data-label="Claude found">Some text as small as 9px</td><td data-label="What changed">13px minimum for anything a visitor reads</td></tr>
+          </tbody>
+        </table>
+
+        <div class="case-section"><h2>A map that knows what&#x27;s going on</h2></div>
+        <div class="tfold-row">
+          <figure>
+            <img src="../images/thousandfold/phone-map-2d.jpg" alt="Festival map with the river down the middle, five dashed zones and colored venue icons" width="786" height="1704" loading="lazy">
+            <figcaption><b>Find it.</b> Five zones sit around the river. Filter by medium, saved works, alerts or amenities.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/thousandfold/phone-map-3d.jpg" alt="The same map tilted into 3D, with buildings rising around the river" width="786" height="1704" loading="lazy">
+            <figcaption><b>Picture it.</b> Switch to 3D to see the venues as buildings along the streets.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/thousandfold/phone-alert.jpg" alt="Red severe weather warning covering the top of Explore, with a Navigate button" width="786" height="1704" loading="lazy">
+            <figcaption><b>Act on it.</b> Safety alerts name the closest indoor venue and open the map.</figcaption>
+          </figure>
+        </div>
+
+        <div class="case-section"><h2>Made for everyone who shows up</h2></div>
+        <div class="figure-grid pair">
+          <img src="../images/thousandfold/kiosk-vote-03-piece.jpg" alt="Artwork screen on the voting kiosk in English at the normal text size" width="1660" height="800" loading="lazy">
+          <img src="../images/thousandfold/kiosk-piece-es-large.jpg" alt="The same screen in Spanish at the extra large text size" width="1660" height="800" loading="lazy">
+        </div>
+        <p class="case-text">The voting kiosk keeps language and text size on every screen. On the phone, a reduce motion switch stills the rivers and sliding cards, and the map marks step-free venues.</p>
+
+    </div>
+    <a class="next-project" href="course-registration.html">
+      <span class="eyebrow">Next project</span>
+      <h2>Course Registration</h2>
+      <span class="arrow-link">View case study <span aria-hidden="true">&rarr;</span></span>
+    </a>
+  </main>
+  <footer class="site-footer">
+    <div class="container container-wide footer-inner">
+      <span>&copy; <span class="year">2026</span> Arin Sarres</span>
+      <nav aria-label="Footer"><ul><li><a href="../index.html">My Work</a></li><li><a href="../resume.html">Résumé</a></li><li><a href="../contact.html">Contact</a></li></ul></nav>
+      <div class="footer-right">
+        <a class="back-to-top" href="#top">Back to top &uarr;</a>
+        <a class="social" href="https://www.linkedin.com/in/arin-sarres-" target="_blank" rel="noopener" aria-label="LinkedIn (opens in new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>
