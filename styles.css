@@ -113,6 +113,7 @@ p, li, dd, .mercado-node span { line-height: calc(1em + 2pt); }
 }
 .logo { justify-self: center; display: block; }
 .logo img { width: 72px; }
+.logo-text { font-size: var(--fs-lg); font-weight: 700; line-height: var(--lh-tight); letter-spacing: var(--tracking-caps); color: var(--ink); text-decoration: none; white-space: nowrap; }
 .header-right { justify-self: end; display: flex; align-items: center; gap: var(--s-4); }
 .social { display: inline-flex; padding: var(--s-2); border-radius: 50%; }
 .social svg { width: 18px; height: 18px; fill: var(--muted); transition: fill 0.2s; }
